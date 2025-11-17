@@ -1,0 +1,157 @@
+Documentação Técnica – Sistema de Gestão Financeira Pessoal Orientada
+1. Visão Geral do Sistema
+
+O projeto consiste no desenvolvimento de um aplicativo de gestão financeira pessoal focado em orientação ao usuário, previsão de gastos e gestão inteligente de categorias, combinando análise de dados, visualização e automação para apoiar o planejamento financeiro.
+
+O sistema será responsável por:
+
+Registrar e categorizar despesas e receitas
+
+Monitorar saldo e gastos em tempo real
+
+Emitir alertas e recomendações baseadas em metas e percentuais
+
+Gerar previsões a partir de histórico e valores fixos cadastrados
+
+Armazenar e gerenciar empréstimos pessoais
+
+Exibir dados de forma visual (gráficos, relatórios e planilhas)
+
+2. Objetivos Técnicos
+
+Criar uma plataforma robusta para controle financeiro pessoal.
+
+Implementar algoritmos para análise de comportamento e previsão de gastos.
+
+Garantir interface intuitiva e responsiva com visualizações claras.
+
+Utilizar notificações inteligentes para orientar o usuário sobre limites e excessos.
+
+Gerenciar dados sensíveis com segurança (criptografia e autenticação).
+
+Suportar operação multiplataforma (web/mobile).
+
+3. Escopo Funcional
+3.1 Módulo de Autenticação
+
+Cadastro / Login
+
+Recuperação de senha
+
+Autenticação por token (JWT ou OAuth2)
+
+Proteção de dados com criptografia
+
+3.2 Módulo de Gerenciamento Financeiro
+Entradas
+
+Registro de despesas
+
+Registro de receitas
+
+Definição de categorias
+
+Upload opcional de comprovantes
+
+Processamento
+
+Cálculo automático de saldo
+
+Classificação por categoria
+
+Atualização de limites e percentuais recomendados
+
+Armazenamento no banco de dados
+
+Saídas
+
+Dashboard com saldo atual
+
+Relatórios diários/mensais
+
+Tendência de consumo
+
+3.3 Módulo de Notificações Inteligentes
+
+Alertas de ultrapassagem de limite por categoria
+
+Recomendações personalizadas baseadas em porcentagens ideais
+
+Notificação de despesas fixas próximas
+
+Avisos sobre comportamento fora da média
+
+Algoritmos envolvidos:
+
+Cálculo de porcentagem de consumo por categoria
+
+Cálculo de desvio em relação ao limite recomendado
+
+Trigger de alertas por eventos financeiros
+
+3.4 Módulo de Visualização de Dados
+
+Planilhas automáticas com filtros
+
+Gráficos (linha, pizza, barras)
+
+Relatórios exportáveis (PDF, XLSX, CSV)
+
+Recursos implementados:
+
+Controle de datas (mês atual, anterior, personalizado)
+
+Dashboards reativos dinamicamente
+
+3.5 Módulo de Previsão de Gastos
+
+Esse módulo utiliza informações de:
+
+Histórico dos últimos meses
+
+Gastos fixos cadastrados
+
+Média móvel
+
+Padrões de consumo recorrentes
+
+Técnicas possíveis:
+
+Média ponderada
+
+Média móvel simples (SMA)
+
+Projeção linear
+
+Regressão (para versões mais avançadas)
+
+Funções do módulo:
+
+Previsão do valor aproximado a ser gasto no mês
+
+Estimativa de quanto o usuário ainda pode gastar
+
+Projeção de saldo futuro considerando valores fixos
+
+3.6 Módulo de Controle de Empréstimos
+
+Funcionalidades:
+
+Registrar valores emprestados
+
+Registrar valores recebidos
+
+Identificar devedores
+
+Definir datas de devolução
+
+Enviar lembretes automáticos
+
+Dados armazenados:
+
+Campo	Tipo	Descrição
+Nome do devedor	String	Identificação
+Valor emprestado	Decimal	Quantia inicial
+Data do empréstimo	Date	Quando ocorreu
+Data prevista retorno	Date	Prazo acordado
+Status	Enum	(Pendente, Concluído)
